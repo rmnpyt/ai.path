@@ -1,0 +1,28 @@
+---
+title: Interactive playground
+description: Two starter simulations for the textbook.
+---
+import Temperature from '../../components/Temperature.astro';
+import Cosine from '../../components/Cosine.astro';
+
+These are starter demonstrations, not completed lessons. Change parameters and observe the mathematical effect.
+
+## Temperature
+
+Temperature rescales logits before softmax:
+
+$$p_i = \frac{\exp(z_i/T)}{\sum_j \exp(z_j/T)}.$$
+
+<Temperature />
+
+**Try it:** compare the distribution at temperature 0.1, 1, and 3. Does changing temperature change the order of logits?
+
+## Vector similarity
+
+For two nonzero vectors, cosine similarity is
+
+$$\cos(\theta)=\frac{A\cdot B}{\|A\|\|B\|}.$$
+
+<Cosine />
+
+**Try it:** move the angle from 0° to 180°. Why is similarity zero at 90°?
